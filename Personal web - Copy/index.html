@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Ammar Razin - Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons Script -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- External CSS Link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+
+    <!-- Precision Tech Crosshair Cursor Elements -->
+    <div class="tech-crosshair-container" id="techCrosshair">
+        <div class="crosshair-line-h"></div>
+        <div class="crosshair-line-v"></div>
+        <div class="crosshair-dot"></div>
+    </div>
+
+    <!-- Ambient Dot Matrix & Neon Accent Pattern Backgrounds -->
+    <div class="dot-matrix-overlay"></div>
+    <div class="ambient-neon-glow glow-top"></div>
+    <div class="ambient-neon-glow glow-bottom"></div>
+
+    <!-- Main Navigation Bar -->
+    <nav>
+        <div class="logo">MAJEN.</div>
+        
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#works">Works</a></li>
+            <li><a href="#explorations">Explorations</a></li>
+            <li><a href="#community">Beyond Academics</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle Theme">
+                <i class="ph-bold ph-sun" id="themeIcon"></i>
+            </button>
+            <a href="#footer" class="btn btn-primary btn-nav-touch">Get in Touch</a>
+            <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle Mobile Menu">
+                <i class="ph-bold ph-list" id="hamburgerIcon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- Hero Section -->
+        <header class="hero">
+            <div class="hero-content">
+                <span class="eyebrow">PORTFOLIO · 2026</span>
+                <div class="title-wrapper">
+                    <h1>HELLO, <br>I'M <br><span class="highlight">AMMAR RAZIN</span></h1>
+                </div>
+                <p class="hero-description">
+                    — Passionate Digital Media student & visual storyteller based in Malaysia. Skilled in multimedia production, creative content development, and leadership.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#footer" class="btn btn-primary">Get in Touch <i class="ph-bold ph-arrow-right"></i></a>
+                    <a href="#works" class="btn btn-outline">View Works</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class="image-container">
+                    <img src="images/jen.JPG" alt="Muhammad Ammar Razin" class="hero-img">
+                    <div class="badge badge-left">
+                        <span>KNOWN AS</span>
+                        <strong>MAJEN</strong>
+                    </div>
+                    <div class="badge badge-right">
+                        <span>SINCE</span>
+                        <strong>2024</strong>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Recent Works Section -->
+        <section id="works">
+            <div class="section-header">
+                <h2>Recent Works</h2>
+                <span>Selected Projects</span>
+            </div>
+            <div class="works-grid">
+                <!-- Project Card 1: De Dusun Cafe -->
+                <div class="work-card" 
+                     data-type="dual-link"
+                     data-title="Social Media Manager @ De Dusun Cafe Melaka" 
+                     data-desc="Designed and mapped out architectural landing page layouts for localized business branding. Served as the primary photographer, videographer and content writer for digital marketing assets."
+                     data-tiktok="https://www.tiktok.com/@dedusuncafemelaka"
+                     data-website="https://dedusunmelaka.com/">
+                    <div class="work-img-wrapper">
+                        <span class="pill-tag">June 2025 - July 2026</span>
+                        <img src="images/ddnn.jpg" alt="De Dusun Cafe" class="work-img">
+                    </div>
+                    <div class="work-content">
+                        <h3>Social Media Manager @ De Dusun Cafe Melaka</h3>
+                        <p>Designed and mapped out architectural landing page layouts for localized business branding.</p>
+                        <div class="icon-circle"><i class="ph-bold ph-arrow-up-right"></i></div>
+                    </div>
+                </div>
+                <!-- Project Card 2: Baba Nyonya Documentary Video -->
+                <div class="work-card" 
+                     data-type="video"
+                     data-title="Baba Nyonya: Satu Jiwa, Dua Budaya" 
+                     data-desc="Served as the scriptwriter and audio engineer for the overall documentary production. Handled camera operations and visual composition as the videographer for interview shots."
+                     data-youtube="SRWYTYoaQgw"> 
+                    <div class="work-img-wrapper">
+                        <span class="pill-tag">June 2025 - July 2026</span>
+                        <img src="images/bbny.png" alt="Baba Nyonya Documentary Thumbnail" class="work-img">
+                    </div>
+                    <div class="work-content">
+                        <h3>Documentary Production: "Baba Nyonya: Satu Jiwa, Dua Budaya"</h3>
+                        <p>Served as the scriptwriter and audio engineer for the overall documentary production.</p>
+                        <div class="icon-circle"><i class="ph-bold ph-arrow-up-right"></i></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Explorations & Expertise Section Layout -->
+        <section id="explorations">
+            <div class="section-header-light">
+                <h2>EXPLORATIONS & EXPERTISE</h2>
+            </div>
+            
+            <!-- Tab Penapis Genre -->
+            <div class="category-tabs-row" id="tabsContainer">
+                <button class="tab-pill active" data-target="photography">Photography</button>
+                <button class="tab-pill" data-target="graphicDesign">Graphic design</button>
+                <button class="tab-pill" data-target="gameDev">Game development</button>
+                <button class="tab-pill" data-target="videography">Videography and...</button>
+                <button class="tab-pill" data-target="webDev">Website development</button>
+                <button class="tab-pill" data-target="aiArt">Ai generated artwork</button>
+            </div>
+
+            <!-- Dynamic Grid Showcase -->
+            <div class="showcase-grid-container">
+                <div class="showcase-grid-header">
+                    <h3 id="boardTitle">Photography</h3>
+                    <p id="boardDesc">Visual compositions focusing on commercial product setups, traditional apparel portraiture, and localized food presentation assets.</p>
+                </div>
+                
+                <div class="showcase-grid" id="showcaseGrid">
+                    <!-- Dimuatkan secara dinamik menggunakan JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Beyond Academics Bento Grid Section (Interactive Click to Expand) -->
+        <section id="community">
+            <div class="section-header">
+                <h2>BEYOND ACADEMICS</h2>
+                <span>Community Leadership & Extra Works</span>
+            </div>
+
+            <div class="community-bento-grid">
+                <!-- Bento Card 1: Futsal U19 Tournament -->
+                <div class="bento-comm-card"
+                     data-title="Pertandingan Futsal U19"
+                     data-org="Anjuran Persatuan Kebajikan Ukhwatul Ummah Kinta Perak & Pusat Khidmat Ahli Parlimen Ipoh Timor"
+                     data-desc="Managed overall event operations, led media promotional campaigns, and drove player recruitment for youth community engagement. Responsible for venue coordination, team registration, and on-site event execution."
+                     data-img="images/clis1.jpg">
+                    <div class="comm-img-box">
+                        <img src="images/clis1.jpg" alt="Pertandingan Futsal U19">
+                        <span class="comm-pill">Event Manager & Media</span>
+                    </div>
+                    <div class="comm-card-content">
+                        <h3>Pertandingan Futsal U19</h3>
+                        <span class="comm-org">Anjuran Persatuan Kebajikan Ukhwatul Ummah & Pusat Khidmat MP Ipoh Timor</span>
+                        <p>Managed overall event operations, led media promotional campaigns, and drove player recruitment for youth community engagement.</p>
+                    </div>
+                </div>
+
+                <!-- Bento Card 2: Program Iftar Tahfiz -->
+                <div class="bento-comm-card"
+                     data-title="Program Iftar Bersama Pelajar Maahad Tahfiz Miftahul Jannah"
+                     data-org="Dengan Kerjasama Urus Cemerlang Enterprise"
+                     data-desc="Headed digital media promotion and secured catering sponsorship via family enterprise (Urus Cemerlang Enterprise) to support local tahfiz students during Ramadan. Handled poster distributions, QR donation drives, and event logistics."
+                     data-img="images/clis2.jpg">
+                    <div class="comm-img-box">
+                        <img src="images/clis2.jpg" alt="Program Iftar Maahad Tahfiz">
+                        <span class="comm-pill">Media Lead & Catering Sponsor</span>
+                    </div>
+                    <div class="comm-card-content">
+                        <h3>Program Iftar Bersama Pelajar Maahad Tahfiz</h3>
+                        <span class="comm-org">Miftahul Jannah x Urus Cemerlang Enterprise</span>
+                        <p>Headed digital media promotion and secured catering sponsorship via family enterprise to support local tahfiz students during Ramadan.</p>
+                    </div>
+                </div>
+
+                <!-- Bento Card 3: Back To School Program -->
+                <div class="bento-comm-card"
+                     data-title="Program Sumbangan Back To School"
+                     data-org="Parti Keadilan Rakyat Cabang Ipoh Timor"
+                     data-desc="Designed official promotional posters and managed live PA system operations as technical crew during the welfare distribution event. Ensured smooth audio delivery and visual branding execution throughout the community program."
+                     data-img="images/clis3.jpg">
+                    <div class="comm-img-box">
+                        <img src="images/clis3.jpg" alt="Program Back To School">
+                        <span class="comm-pill">Poster Designer & PA Crew</span>
+                    </div>
+                    <div class="comm-card-content">
+                        <h3>Program Sumbangan Back To School</h3>
+                        <span class="comm-org">Parti Keadilan Rakyat Cabang Ipoh Timor</span>
+                        <p>Designed official promotional posters and managed live PA system operations as technical crew during the welfare distribution event.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about">
+            <h2 class="about-title">ABOUT ME</h2>
+            <div class="about-grid">
+                <div class="bento-box box-education">
+                    <div class="bento-header">Education <i class="ph-fill ph-sparkle"></i></div>
+                    <div class="timeline-item active">
+                        <div class="timeline-title">Diploma in New Media Communication Technology</div>
+                        <div class="timeline-subtitle">Universiti Teknologi MARA (UiTM)</div>
+                        <div class="timeline-meta">
+                            <span class="pill-outline">October 2024 - Present</span>
+                            <span class="pill-solid">CGPA 3.13</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item" style="margin-bottom:0;">
+                        <div class="timeline-title">Sijil Pelajaran Malaysia (SPM)</div>
+                        <div class="timeline-subtitle">Sekolah Menengah Kebangsaan Agama Slim River</div>
+                        <div class="timeline-meta">
+                            <span class="pill-outline">January 2019 - January 2023</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bento-box bento-dark box-awards">
+                    <div class="bento-header">AWARDS <i class="ph-fill ph-sparkle"></i></div>
+                    <ul class="award-list">
+                        <li><i class="ph-bold ph-caret-right"></i> Silver Award - Melaka International Intellectual Exposition (MIIEX) | 2026</li>
+                        <li><i class="ph-bold ph-caret-right"></i> Excellent Award - International Youth Robotic Competition (IRCC) Creative Coder Challenge 2022</li>
+                        <li><i class="ph-bold ph-caret-right"></i> Distinction Award - National Level Robotics & Coding Competition (rero:micro Secondary Category) | 2022</li>
+                    </ul>
+                </div>
+
+                <div class="bento-box box-experience">
+                    <div class="bento-header">EXPERIENCE</div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">June 2025 - July 2026</div>
+                        <div class="timeline-title">Head of Technical Bureau</div>
+                        <div class="timeline-subtitle highlight-sub">Pixelfes 2.0</div>
+                        <div class="timeline-subtitle">Managed audio-visual (AV) operations. Supervised 3 sub event technical bureaus.</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">Sep 2025 - Mac 2026</div>
+                        <div class="timeline-title">Vice President (NYDP)</div>
+                        <div class="timeline-subtitle highlight-sub">Kolej Jebat</div>
+                        <div class="timeline-subtitle">Co-led student welfare initiatives and managed student events in collaboration with administration.</div>
+                    </div>
+                    <div class="timeline-item" style="margin-bottom:0; border-left:none; padding-left:0;">
+                        <div class="timeline-date">June 2025 - August 2026</div>
+                        <div class="timeline-title">Head of Technical Bureau</div>
+                        <div class="timeline-subtitle highlight-sub">Kolej Jebat</div>
+                        <div class="timeline-subtitle">Managed AV setup for concert and college events, overseeing multimedia, sound, and lighting systems.</div>
+                    </div>
+                </div>
+
+                <div class="bento-box box-skills">
+                    <div class="bento-header">SKILLS</div>
+                    <div class="skills-container">
+                        <span class="skill-tag">CapCut</span>
+                        <span class="skill-tag">Adobe After Effects</span>
+                        <span class="skill-tag">Adobe Illustrator</span>
+                        <span class="skill-tag">Photoshop</span>
+                        <span class="skill-tag">Figma</span>
+                        <span class="skill-tag">Canva</span>
+                        <span class="skill-tag">Blender</span>
+                        <span class="skill-tag">Unreal Engine 5</span>
+                        <span class="skill-tag">Adobe Dreamweaver</span>
+                        <span class="skill-tag">Visual Studio Code</span>
+                        <span class="skill-tag">Public Speaking</span>
+                        <span class="skill-tag">Event Management</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer Area -->
+    <footer id="footer">
+        <div class="footer-content">
+            <div class="footer-left">
+                <span>LET'S COLLABORATE</span>
+                <h2>LET'S CREATE<br>TOGETHER.</h2>
+                <p style="margin-top:1.5rem; font-size:0.85rem; color:var(--text-light); max-width:320px;">
+                    <i class="ph-bold ph-map-pin"></i> Setia Impian 8, Setia Alam, Selangor<br>
+                    <i class="ph-bold ph-phone" style="margin-top:0.5rem;"></i> 011-3536-0073
+                </p>
+            </div>
+            <div class="footer-right">
+                <a href="mailto:ammrrzn@gmail.com" class="btn btn-primary">
+                    <i class="ph-bold ph-envelope-simple"></i> ammrrzn@gmail.com
+                </a>
+                <div class="social-links">
+                    <a href="https://instagram.com/marrrazin" target="_blank">
+                        <i class="ph-bold ph-instagram-logo"></i> Instagram (@marrrazin)
+                    </a>
+                    <a href="https://linkedin.com/in/ammar-razin" target="_blank">
+                        <i class="ph-bold ph-linkedin-logo"></i> LinkedIn (Ammar Razin)
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Universal Project Popup Container -->
+    <div class="modal" id="projectModal">
+        <div class="modal-content" id="modalContentBox">
+            <i class="ph-bold ph-x close-btn" id="closeModal"></i>
+            <h2 id="modalTitle">Project Title</h2>
+            <p id="modalDesc">Project description goes here.</p>
+            
+            <!-- Video Presentation Container -->
+            <div class="video-container" id="modalVideoContainer">
+                <iframe id="modalVideo" width="100%" height="100%" src="" frameborder="0" allowfullscreen></iframe>
+            </div>
+
+            <!-- Dual Action Button Container Links -->
+            <div class="modal-links-container" id="modalLinksContainer">
+                <a href="#" id="modalTikTokBtn" target="_blank" class="btn btn-tiktok">
+                    <i class="ph-bold ph-tiktok-logo"></i> View TikTok Content
+                </a>
+                <a href="#" id="modalWebsiteBtn" target="_blank" class="btn btn-primary">
+                    <i class="ph-bold ph-globe"></i> Visit Live Website
+                </a>
+            </div>
+
+            <div class="modal-gallery-grid" id="modalGalleryContainer"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
